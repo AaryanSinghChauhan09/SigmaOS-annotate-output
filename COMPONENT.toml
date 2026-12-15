@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-annotate-output"
+tier = 3
+stability = "beta"
+language = "rust"
+description = "annotate-output-compatible runner that prefixes program stdout/stderr lines with timestamps (devscripts)"
+upstream = []
+
+[contract]
+provides = ["annotate-output", "sigmaos-annotate-output"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "none"
