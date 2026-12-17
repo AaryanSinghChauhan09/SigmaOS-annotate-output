@@ -34,3 +34,7 @@ cargo fmt --check
   builtins) terminate the wrapper subshell early, breaking the
   exit-code protocol — emulated by reporting `exitcode 2` with a raw
   `Illegal number:` stderr line, matching the reference.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-annotate-output-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
