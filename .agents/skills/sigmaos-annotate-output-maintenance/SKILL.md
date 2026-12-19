@@ -1,6 +1,6 @@
 ---
 name: sigmaos-annotate-output-maintenance
-description: Maintain SigmaOS-annotate-output (system): annotate-output-compatible runner that prefixes program stdout/stderr lines with timestamps (devscripts)
+description: "Maintain SigmaOS-annotate-output (system): annotate-output-compatible runner that prefixes program stdout/stderr lines with timestamps (devscripts)"
 ---
 
 # SigmaOS-annotate-output Maintenance & Parity Skill
