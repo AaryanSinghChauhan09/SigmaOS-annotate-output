@@ -1,4 +1,7 @@
 # Changelog
+
 ## Unreleased
-- Initial implementation: package changes-file .deb/.udeb listing with conffiles,
-  diversions, dpkg path rules, localepurge and prelink awareness.
+
+### Changed
+
+- annotate-output: devscripts-compatible stream annotator (byte-identical) (2026-12-15, `99b8042`)
