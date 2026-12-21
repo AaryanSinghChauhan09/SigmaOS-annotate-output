@@ -4,7 +4,7 @@ annotate-output-compatible runner that prefixes program stdout/stderr lines with
 
 ## Overview
 
-`SigmaOS-annotate-output` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-annotate-output` — annotate-output-compatible runner that prefixes program stdout/stderr lines with timestamps (devscripts). It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
