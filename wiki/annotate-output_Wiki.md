@@ -6,7 +6,7 @@ annotate-output-compatible runner that prefixes program stdout/stderr lines with
 
 SigmaOS-annotate-output is a SigmaOS component. **Language:** rust · **Tier:** 3 · **Stability:** beta
 
-**Provides:** `annotate-output` `sigmaos-annotate-output`
+**Provides:** `annotate-output`, `sigmaos-annotate-output`
 
 **Depends on:** (none)
 
