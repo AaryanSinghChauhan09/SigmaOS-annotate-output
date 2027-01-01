@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! annotate-output — Rust port of the devscripts `annotate-output` shell
 //! script. Runs a program and prefixes each stdout/stderr line with a
 //! timestamp (or literal format string) plus an `O:`/`E:`/`I:` marker.
