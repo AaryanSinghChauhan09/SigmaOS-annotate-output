@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [annotate-output_Wiki](annotate-output_Wiki.md) — SigmaOS-annotate-output Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-annotate-output — Development Plan
 
 ## Fleet
 
